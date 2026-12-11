@@ -872,15 +872,15 @@ h3 {
 }
 
 .device-screen img,
-.gallery-screen img,
-.preview-content img {
+.gallery-screen img {
+  display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
+  align-self: start;
   object-fit: contain;
 }
 
 .device-screen img {
-  min-height: 478px;
   background: var(--white);
 }
 
@@ -1263,7 +1263,6 @@ tbody td {
 }
 
 .gallery-screen img {
-  min-height: 255px;
   background: #fff;
 }
 
@@ -1706,8 +1705,7 @@ tbody td {
     width: min(250px, 94%);
   }
 
-  .device-screen,
-  .device-screen img {
+  .device-screen {
     min-height: 430px;
   }
 
@@ -1964,8 +1962,7 @@ tbody td {
     border-radius: 32px;
   }
 
-  .device-screen,
-  .device-screen img {
+  .device-screen {
     min-height: 405px;
     border-radius: 25px;
   }
@@ -2078,8 +2075,7 @@ tbody td {
     border-radius: 17px;
   }
 
-  .gallery-screen,
-  .gallery-screen img {
+  .gallery-screen {
     min-height: 210px;
     border-radius: 13px;
   }
